@@ -1,4 +1,5 @@
 waktu,mag,depth,lat,lon,tempat,kelas,kota,jarak_km,jarak_bkl
+02 Dec 20:17,5.0,111.3,-0.601,99.93,"21 km W of Pariaman, Indonesia",Sedang,Padang,61,440
 28 Nov 15:30,4.5,33.9,4.798,94.156,"154 km WSW of Banda Aceh, Indonesia",Ringan,Banda Aceh,154,1313
 25 Nov 06:16,4.2,10.0,1.595,94.479,"233 km WSW of Sinabang, Indonesia",Ringan,Banda Aceh,450,1052
 24 Nov 06:33,4.2,250.4,-6.509,108.683,"25 km NNE of Cirebon, Indonesia",Ringan,Bandar Lampung,397,772
@@ -10,5 +11,5 @@ waktu,mag,depth,lat,lon,tempat,kelas,kota,jarak_km,jarak_bkl
 09 Nov 08:12,4.3,10.0,-4.022,100.11,"227 km SSE of Tuapejat, Indonesia",Ringan,Bengkulu,240,240
 07 Nov 13:54,4.5,83.1,6.059,94.848,"55 km WNW of Sabang, Indonesia",Ringan,Banda Aceh,77,1371
 06 Nov 17:30,4.2,10.0,-2.075,98.719,"96 km W of Tuapejat, Indonesia",Ringan,Padang,220,438
+05 Nov 12:29,4.3,10.0,-6.817,102.277,"southwest of Sumatra, Indonesia",Ringan,Bengkulu,335,335
 04 Nov 17:45,4.4,10.0,0.666,96.831,"108 km W of Teluk Dalam, Indonesia",Ringan,Medan,384,781
-03 Nov 01:23,4.2,10.0,1.427,99.256,"5 km NNW of Padangsidempuan, Indonesia",Ringan,Medan,249,670
