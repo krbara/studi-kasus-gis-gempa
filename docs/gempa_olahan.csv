@@ -1,4 +1,5 @@
 waktu,mag,depth,lat,lon,tempat,kelas,kota,jarak_km,jarak_bkl
+22 Dec 16:30,5.0,30.8,-6.052,104.474,"111 km SW of Bandar Lampung, Indonesia",Sedang,Bandar Lampung,111,350
 15 Dec 21:05,4.9,10.0,-6.289,102.296,"271 km SSW of Pagar Alam, Indonesia",Ringan,Bengkulu,277,277
 10 Dec 09:56,4.5,10.0,5.105,95.693,"42 km SW of Sigli, Indonesia",Ringan,Banda Aceh,64,1230
 09 Dec 19:03,4.5,38.1,-6.379,104.523,"133 km SW of Bandar Lampung, Indonesia",Ringan,Bandar Lampung,133,381
@@ -9,4 +10,3 @@ waktu,mag,depth,lat,lon,tempat,kelas,kota,jarak_km,jarak_bkl
 26 Nov 01:29,4.2,35.0,-6.857,105.275,"81 km SW of Labuan, Indonesia",Ringan,Bandar Lampung,159,476
 25 Nov 06:16,4.2,10.0,1.595,94.479,"233 km WSW of Sinabang, Indonesia",Ringan,Banda Aceh,450,1052
 24 Nov 06:33,4.2,250.4,-6.509,108.683,"25 km NNE of Cirebon, Indonesia",Ringan,Bandar Lampung,397,772
-22 Nov 10:24,4.5,27.9,-0.756,98.832,"144 km W of Pariaman, Indonesia",Ringan,Padang,170,509
